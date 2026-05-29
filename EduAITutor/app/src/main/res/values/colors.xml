@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Colors -->
+    <color name="primary">#5b84ff</color>
+    <color name="primary_container">#5b84ff</color>
+    <color name="on_primary">#ffffff</color>
+    <color name="on_primary_container">#ffffff</color>
+    
+    <color name="secondary">#22c55e</color>
+    <color name="secondary_container">#22c55e</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_secondary_container">#000000</color>
+    
+    <color name="tertiary">#fb7185</color>
+    <color name="tertiary_container">#fb7185</color>
+    <color name="on_tertiary">#ffffff</color>
+    <color name="on_tertiary_container">#ffffff</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#070b14</color>
+    <color name="surface">#101828</color>
+    <color name="surface_soft">#1a1f2e</color>
+    <color name="surface_dim">#0d1117</color>
+    
+    <!-- Text Colors -->
+    <color name="on_background">#f8fafc</color>
+    <color name="on_surface">#e6edf5</color>
+    <color name="on_surface_variant">#94a3b8</color>
+    <color name="outline">#94a3b8</color>
+    
+    <!-- Semantic Colors -->
+    <color name="success">#22c55e</color>
+    <color name="error">#fb7185</color>
+    <color name="warning">#f59e0b</color>
+    <color name="info">#5b84ff</color>
+</resources>

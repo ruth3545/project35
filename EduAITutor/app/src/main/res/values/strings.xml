@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EduAI Tutor</string>
+    <string name="tagline">Learn Programming &amp; Cybersecurity</string>
+    <string name="hero_title">Start your journey with friendly guided lessons.</string>
+    <string name="hero_copy">Choose a course and unlock code exercises, live editor support, and AI mentoring.</string>
+    
+    <!-- Courses -->
+    <string name="python_basics">Learn Python</string>
+    <string name="python_desc">Begin with beginner-friendly Python fundamentals.</string>
+    <string name="cybersecurity">Python for Cybersecurity</string>
+    <string name="cybersecurity_desc">Explore safe hacking concepts and network scripting.</string>
+    <string name="html_css">HTML &amp; CSS Lessons</string>
+    <string name="html_css_desc">Build responsive web pages with modern styling tips.</string>
+    
+    <!-- Buttons -->
+    <string name="open_compiler">Open Compiler</string>
+    <string name="ask_ai">Ask AI Mentor</string>
+    <string name="next_lesson">Next Lesson</string>
+    <string name="download_lesson">Download Lesson</string>
+    <string name="run_code">Run Code</string>
+    <string name="clear">Clear</string>
+    <string name="send">Send</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="home">Home</string>
+    
+    <!-- AI Mentor -->
+    <string name="ai_mentor">AI Mentor</string>
+    <string name="ai_premium_badge">Premium</string>
+    <string name="ask_ai_hint">Ask the AI mentor about this lesson</string>
+    
+    <!-- Lesson -->
+    <string name="lesson_title">Loading lesson...</string>
+    <string name="lesson_explanation">Please wait while your lesson loads.</string>
+    <string name="code_example">Code Example</string>
+    <string name="practice_exercise">Practice Exercise</string>
+    
+    <!-- Compiler -->
+    <string name="python_compiler">Python Compiler</string>
+    <string name="write_python">Write Python code</string>
+    <string name="output">Output</string>
+    <string name="error">Error</string>
+    <string name="placeholder_code">print(\'Hello from EduAI\')</string>
+    
+    <!-- Messages -->
+    <string name="loading">Loading...</string>
+    <string name="error_network">No internet connection. Showing cached content.</string>
+    <string name="offline_available">Available Offline</string>
+    <string name="upgrade_premium">Upgrade to Premium</string>
+    <string name="unlimited_ai">Unlimited AI Questions</string>
+</resources>
